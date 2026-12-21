@@ -800,8 +800,8 @@ var init = () => {
 
   {
     perm2 = theory.createPermanentUpgrade(4, currency, new ExponentialCost(BigNumber.TEN.pow(350), BigNumber.TEN.pow(400).log2()));
-    perm2.getDescription = (amount) => Localization.format(getLoc(`lambdaPermaDesc`), Math.min(perm1.level + 1, 2));
-    perm2.getInfo = (amount) => Localization.format(getLoc(`lambdaPermaInfo`), Math.min(perm1.level + 1, 2));
+    perm2.getDescription = (amount) => Localization.format(getLoc(`lambdaPermaDesc`), Math.min(perm2.level + 1, 2));
+    perm2.getInfo = (amount) => Localization.format(getLoc(`lambdaPermaInfo`), Math.min(perm2.level + 1, 2));
     perm2.boughtOrRefunded = (_) => updateAvailability();
     perm2.maxLevel = 2;
   }

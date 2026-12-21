@@ -56,7 +56,7 @@ and of course:
 
 - The entire Discord community, who've playtested this theory and reported many bugs, especially those active in #custom-theories-dev!
 
-We hope you enjoy playing this theory as much as we had developing it and comping up with ideas for it!
+We hope you enjoy playing this theory as much as we had developing it and coming up with ideas for it!
 
 - The Eulers-Formula-CT Team`,
         de:
@@ -338,7 +338,7 @@ const locStrings = {
         ach8: `Are we done yet?`,
         ach9: `A New Professor`,
         ach10: `Automatic Analysis`,
-        ach10Desc: `Let your machine leraning algorithm calculate the theory for you.`,
+        ach10Desc: `Let your machine learning algorithm calculate the theory for you.`,
         ach11: `Realistic Methods`,
         ach11Desc: `Figure out how to use R (real dimension).`,
         ach12: `Imaginary Concepts`,
@@ -473,7 +473,7 @@ Since the start of summer break, it has plagued you.
 
 You look over the theory again and notice something.
 After all this work, how come you never changed the bases of 'b' and 'c'?
-You gain motivation and strat work on the theory again.`,
+You gain motivation and start work on the theory again.`,
         story10Title: `Frustration`,
         story10:
 `You wake up in a sudden panic.
@@ -1288,9 +1288,9 @@ PS: Если Вы это читаете, можете написать в ЛС p
         rMilestone: `Відкрити дійсну частину R`,
         iMilestone: `Відкрити уявну частину I`,
         b2MilestoneDesc: `$\\uparrow основу b_2$ на 0.01`,
-        b2MilestoneInfo: `Збільшує основу b_2$ на 0.01`,
+        b2MilestoneInfo: `Збільшує основу $b_2$ на 0.01`,
         c2MilestoneDesc: `$\\uparrow основу c_2$ на 0.0125`,
-        c2MilestoneInfo: `Збільшує основу c_2$ на 0.0125`,
+        c2MilestoneInfo: `Збільшує основу $c_2$ на 0.0125`,
         achCat1: `Валюти`,
         achCat2: `Цілі`,
         achCat3: `Публікації`,

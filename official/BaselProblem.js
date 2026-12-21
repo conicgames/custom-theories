@@ -108,14 +108,14 @@ const locStrings = {
     },
     en: {
         aPermaDesc: `Unlock $a$ milestone lv {0}`,
-        aPermaInfo: `Milestone: $\\uparrow a$ by $\\frac{{{0}}^2}{1000}$`,
+        aPermaInfo: `Milestone: $\\uparrow a$ by $\\frac{{{0}^2}}{{1000}}$`,
         qPermaDesc: `Unlock $q$ milestone lv {0}`,
-        qPermaInfo: `Milestone: Unlock $q_{{0}}$`,
+        qPermaInfo: `Milestone: Unlock $q_{{{0}}}$`,
         rMilestoneDesc: `Invert $\\dot{r}$ equation`,
         rMilestoneInfo: `Inverts the $\\dot{r}$ equation`,
         tMilestoneDesc: `Improve variable $t$`,
         tMilestoneInfo: `Moves $t$ outside the $a$ exponent.`,
-        aMilestoneDesc: `$\\uparrow a$ by $\\frac{{{0}}^2}{1000}$`,
+        aMilestoneDesc: `$\\uparrow a$ by $\\frac{{{0}^2}}{{1000}}$`,
         story1Title: `Infinite Series`,
         story1:
 `You find an interesting unsolved problem in an old mathematics textbook.
@@ -232,14 +232,14 @@ We hope you enjoyed playing through this, as much as we did making and designing
     },
     de: {
         aPermaDesc: `Schalte $a$ Meilensteinlevel {0} frei`,
-        aPermaInfo: `Meilenstein: $\\uparrow a$ um $\\frac{{{0}}^2}{1000}$`,
+        aPermaInfo: `Meilenstein: $\\uparrow a$ um $\\frac{{{0}^2}}{{1000}}$`,
         qPermaDesc: `Schalte $q$ Meilenstein {0} frei`,
-        qPermaInfo: `Meilenstein: Schalte $q_{{0}}$ frei`,
+        qPermaInfo: `Meilenstein: Schalte $q_{{{0}}}$ frei`,
         rMilestoneDesc: `$\\dot{r}$ Gleichung umkehren`,
         rMilestoneInfo: `Kehrt die $\\dot{r}$ Gleichung um`,
         tMilestoneDesc: `Variable $t$ verbessern`,
         tMilestoneInfo: `Verschiebt $t$ außerhalb des Exponenten $a$.`,
-        aMilestoneDesc: `$\\uparrow a$ um $\\frac{{{0}}^2}{1000}$`,
+        aMilestoneDesc: `$\\uparrow a$ um $\\frac{{{0}^2}}{{1000}}$`,
         story1Title: `Unendliche Reihe`,
         story1:
 `In einem alten Mathematiklehrbuch finden Sie ein interessantes ungelöstes Problem.
@@ -356,14 +356,14 @@ Wir hoffen, dass Ihnen das Durchspielen genauso viel Spaß gemacht hat wie uns b
     },
     fr: {
         aPermaDesc: `Débloquer le niveau {0} de l'amélioration de $a$`,
-        aPermaInfo: `Amélioration : $\\uparrow a$ de $\\frac{{{0}}^2}{1000}$`,
+        aPermaInfo: `Amélioration : $\\uparrow a$ de $\\frac{{{0}^2}}{{1000}}$`,
         qPermaDesc: `Débloquer le niveau {0} de l'amélioration de $q$`,
-        qPermaInfo: `Amélioration : Débloquer $q_{{0}}$`,
+        qPermaInfo: `Amélioration : Débloquer $q_{{{0}}}$`,
         rMilestoneDesc: `Inverser l'équation de $r$`,
         rMilestoneInfo: `Inverse l'équation de $r$`,
         tMilestoneDesc: `Améliorer la variable $t$`,
         tMilestoneInfo: `Déplace $t$ en dehors de l'exposant $a$.`,
-        aMilestoneDesc: `Augmente $a$ de $\\frac{{{0}}^2}{1000}$`,
+        aMilestoneDesc: `Augmente $a$ de $\\frac{{{0}^2}}{{1000}}$`,
         story1Title: `Série infinie`,
         story1:
 `Vous trouvez un problème intéressant non résolu dans un vieux manuel de mathématiques.
@@ -481,14 +481,14 @@ Nous espérons que vous avez apprécié de jouer à travers cela, autant que nou
     },
     ja: {
         aPermaDesc: `$a$マイルストーンLv.{0}を解放`,
-        aPermaInfo: `マイルストーン:$\\uparrow a$を$\\frac{{{0}}^2}{1000}$増加`,
+        aPermaInfo: `マイルストーン:$\\uparrow a$を$\\frac{{{0}^2}}{{1000}}$増加`,
         qPermaDesc: `$q$マイルストーンLv.{0}を解放`,
-        qPermaInfo: `マイルストーン:$q_{{0}}$を解放`,
+        qPermaInfo: `マイルストーン:$q_{{{0}}}$を解放`,
         rMilestoneDesc: `$\\dot{r}$の式を反転`,
         rMilestoneInfo: `$\\dot{r}$の式を反転する`,
         tMilestoneDesc: `変数$t$を改良`,
         tMilestoneInfo: `$t$を$a$の指数の外へ移動する。`,
-        aMilestoneDesc: `$\\uparrow a$を$\\frac{{{0}}^2}{1000}$増加`,
+        aMilestoneDesc: `$\\uparrow a$を$\\frac{{{0}^2}}{{1000}}$増加`,
         story1Title: `無限級数`,
         story1:
 `あなたは古い数学の教科書の中に、興味深い未解決問題を見つける。
@@ -607,14 +607,14 @@ pi^2/6。
     },
     ru: {
         aPermaDesc: `Разблокировать {0} уровень улучшения $a$`,
-        aPermaInfo: `Улучшение: $\\uparrow a$ на $\\frac{{{0}}^2}{1000}$`,
+        aPermaInfo: `Улучшение: $\\uparrow a$ на $\\frac{{{0}^2}}{{1000}}$`,
         qPermaDesc: `Разблокировать {0} уровень улучшения $q$`,
-        qPermaInfo: `Улучшение: разблокировать $q_{{0}}$`,
+        qPermaInfo: `Улучшение: разблокировать $q_{{{0}}}$`,
         rMilestoneDesc: `Обратить уравнение $\\dot{r}$`,
         rMilestoneInfo: `Обращает уравнение $\\dot{r}$`,
         tMilestoneDesc: `Улучшить переменную $t$`,
         tMilestoneInfo: `Выносит $t$ из степени $a$`,
-        aMilestoneDesc: `$\\uparrow a$ на $\\frac{{{0}}^2}{1000}$`,
+        aMilestoneDesc: `$\\uparrow a$ на $\\frac{{{0}^2}}{{1000}}$`,
         story1Title: `Бесконечный ряд`,
         story1:
 `Вы находите интересную нерешённую задачу в старом учебнике математики.

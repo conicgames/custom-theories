@@ -136,7 +136,6 @@ const locStrings = {
         ach2: ``,
         ach2Desc: ``,
         ach3: ``,
-        ach4: ``,
         ach5: ``,
         ach6: ``,
         ach7: ``,
@@ -199,7 +198,6 @@ const locStrings = {
         ach2: `Amateur Author`,
         ach2Desc: `Publish once.`,
         ach3: `Regular Reporter`,
-        ach4: `Regular Scribbler`,
         ach5: `Studied Scribbler`,
         ach6: `Exemplary Essayist`,
         ach7: `Publication Professional`,
@@ -214,7 +212,7 @@ const locStrings = {
         ach16: `Running Out Of Room`,
         ach17: `You Can Stop Anytime`,
         achPubDesc: `Publish {0} times.`,
-        achApproxDesc: `Get your approximation of e 10^-{0} off true`,
+        achApproxDesc: `Get your approximation of e to 10^-{0} off true`,
         sach1: `Pattern Fanatic`,
         sach1Desc: `Have every variable level the same.`,
         sach1Hint: `Palindromic`,
@@ -295,7 +293,6 @@ Thanks for playing! - ellipsis`
         ach2: `Amateurautor`,
         ach2Desc: `Einmal veröffentlichen.`,
         ach3: `Regelmäßiger Reporter`,
-        ach4: `Regelmäßiger Schreiberling`,
         ach5: `Studierter Schreiber`,
         ach6: `Vorbildlicher Aufsätzer`,
         ach7: `Publikationsprofi`,
@@ -390,7 +387,6 @@ Vielen Dank fürs Mitspielen! - ellipsis`
         ach2: `Auteur Amateur`,
         ach2Desc: `Publiez une fois.`,
         ach3: `Reporter Régulier`,
-        ach4: `Griffonneur Régulier`,
         ach5: `Griffonneur Érudit`,
         ach6: `Essayiste Exemplaire`,
         ach7: `Professionnel de la Publication`,
@@ -486,7 +482,6 @@ Merci d'avoir joué ! - ellipsis`
         ach2: `かけだしの著者`,
         ach2Desc: `出版を1回行う。`,
         ach3: `いつものレポーター`,
-        ach4: `いつもの書き手`,
         ach5: `研鑽を積んだ書き手`,
         ach6: `模範的なエッセイスト`,
         ach7: `出版のプロ`,
@@ -584,7 +579,6 @@ Merci d'avoir joué ! - ellipsis`
         ach2: `Автор-любитель`,
         ach2Desc: `Совершите первую публикацию.`,
         ach3: `Постоянный докладчик`,
-        ach4: `Постоянный писака`,
         ach5: `Начитанный писака`,
         ach6: `Образцовый эссеист`,
         ach7: `Профессионал публикаций`,
@@ -789,20 +783,20 @@ var init = () => {
     
     theory.createAchievement(0, AchievementCat1, getLoc(`ach2`), getLoc(`ach2Desc`), () => numPublications >= 1); //award an achievement with name and description if there has been 1 publish
     theory.createAchievement(1, AchievementCat1, getLoc(`ach3`), Localization.format(getLoc(`achPubDesc`), '3'), () => numPublications >= 3); //same for 3 publications
-    theory.createAchievement(2, AchievementCat1, getLoc(`ach4`), Localization.format(getLoc(`achPubDesc`), '5'), () => numPublications >= 5); //same for 5 publications
-    theory.createAchievement(3, AchievementCat1, getLoc(`ach5`), Localization.format(getLoc(`achPubDesc`), '10'), () => numPublications >= 10); //same for 10 publications
-    theory.createAchievement(4, AchievementCat1, getLoc(`ach6`), Localization.format(getLoc(`achPubDesc`), '20'), () => numPublications >= 20); //same for 20 publications
+    theory.createAchievement(2, AchievementCat1, getLoc(`ach5`), Localization.format(getLoc(`achPubDesc`), '5'), () => numPublications >= 5); //same for 5 publications
+    theory.createAchievement(3, AchievementCat1, getLoc(`ach6`), Localization.format(getLoc(`achPubDesc`), '10'), () => numPublications >= 10); //same for 10 publications
+    theory.createAchievement(4, AchievementCat1, getLoc(`ach7`), Localization.format(getLoc(`achPubDesc`), '20'), () => numPublications >= 20); //same for 20 publications
     
-    theory.createAchievement(6, AchievementCat2, getLoc(`ach7`), Localization.format(getLoc(`achApproxDesc`), '1'), () => inverseE_Gamma >= BigNumber.From("1e0"));
-    theory.createAchievement(7, AchievementCat2, getLoc(`ach8`), Localization.format(getLoc(`achApproxDesc`), '5'), () => inverseE_Gamma >= BigNumber.From("1e5"));
-    theory.createAchievement(8, AchievementCat2, getLoc(`ach9`), Localization.format(getLoc(`achApproxDesc`), '10'), () => inverseE_Gamma >= BigNumber.From("1e10"));
-    theory.createAchievement(9, AchievementCat2, getLoc(`ach10`), Localization.format(getLoc(`achApproxDesc`), '15'), () => inverseE_Gamma >= BigNumber.From("1e15"));
-    theory.createAchievement(10, AchievementCat2, getLoc(`ach11`), Localization.format(getLoc(`achApproxDesc`), '25'), () => inverseE_Gamma >= BigNumber.From("1e25"));
-    theory.createAchievement(11, AchievementCat2, getLoc(`ach12`), Localization.format(getLoc(`achApproxDesc`), '35'), () => inverseE_Gamma >= BigNumber.From("1e35"));
-    theory.createAchievement(12, AchievementCat2, getLoc(`ach13`), Localization.format(getLoc(`achApproxDesc`), '50'), () => inverseE_Gamma >= BigNumber.From("1e50"));
-    theory.createAchievement(13, AchievementCat2, getLoc(`ach14`), Localization.format(getLoc(`achApproxDesc`), '100'), () => inverseE_Gamma >= BigNumber.From("1e100"));
-    theory.createAchievement(14, AchievementCat2, getLoc(`ach15`), Localization.format(getLoc(`achApproxDesc`), '250'), () => inverseE_Gamma >= BigNumber.From("1e250"));
-    theory.createAchievement(15, AchievementCat2, getLoc(`ach16`), Localization.format(getLoc(`achApproxDesc`), '500'), () => inverseE_Gamma >= BigNumber.From("1e500"));
+    theory.createAchievement(6, AchievementCat2, getLoc(`ach8`), Localization.format(getLoc(`achApproxDesc`), '1'), () => inverseE_Gamma >= BigNumber.From("1e0"));
+    theory.createAchievement(7, AchievementCat2, getLoc(`ach9`), Localization.format(getLoc(`achApproxDesc`), '5'), () => inverseE_Gamma >= BigNumber.From("1e5"));
+    theory.createAchievement(8, AchievementCat2, getLoc(`ach10`), Localization.format(getLoc(`achApproxDesc`), '10'), () => inverseE_Gamma >= BigNumber.From("1e10"));
+    theory.createAchievement(9, AchievementCat2, getLoc(`ach11`), Localization.format(getLoc(`achApproxDesc`), '15'), () => inverseE_Gamma >= BigNumber.From("1e15"));
+    theory.createAchievement(10, AchievementCat2, getLoc(`ach12`), Localization.format(getLoc(`achApproxDesc`), '25'), () => inverseE_Gamma >= BigNumber.From("1e25"));
+    theory.createAchievement(11, AchievementCat2, getLoc(`ach13`), Localization.format(getLoc(`achApproxDesc`), '35'), () => inverseE_Gamma >= BigNumber.From("1e35"));
+    theory.createAchievement(12, AchievementCat2, getLoc(`ach14`), Localization.format(getLoc(`achApproxDesc`), '50'), () => inverseE_Gamma >= BigNumber.From("1e50"));
+    theory.createAchievement(13, AchievementCat2, getLoc(`ach15`), Localization.format(getLoc(`achApproxDesc`), '100'), () => inverseE_Gamma >= BigNumber.From("1e100"));
+    theory.createAchievement(14, AchievementCat2, getLoc(`ach16`), Localization.format(getLoc(`achApproxDesc`), '250'), () => inverseE_Gamma >= BigNumber.From("1e250"));
+    theory.createAchievement(15, AchievementCat2, getLoc(`ach17`), Localization.format(getLoc(`achApproxDesc`), '500'), () => inverseE_Gamma >= BigNumber.From("1e500"));
 
     //theory.createSecretAchievement(20, AchievementCat3,"What's 9 + 10?", "21", "October 9th, 2021", () => a1.level == 9 && a2.level == 10 );
     theory.createSecretAchievement(21, AchievementCat3, getLoc("sach1"), getLoc("sach1Desc"), getLoc("sach1Hint"), () => a1.level == b2.level && b1.level == a2.level && 0  < a1.level && a1.level < 10 && 0  < a2.level && a2.level < 10);

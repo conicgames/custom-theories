@@ -394,7 +394,7 @@ var init = () => {
   {
     expterm = theory.createMilestoneUpgrade(5, 1);
     expterm.getDescription = () => getLoc("improveRDesc");
-    expterm.getInfo = () => `$\\dot{r} = r_1(T_nU_n)^{\\log(\\sqrt{2U_n})}S_{\\lfloor \\sqrt{n} \\rfloor}^{${getsnexp(snexp.level).toString(1)}$`;
+    expterm.getInfo = () => `$\\dot{r} = r_1(T_nU_n)^{\\log(\\sqrt{2U_n})}S_{\\lfloor \\sqrt{n} \\rfloor}^{${snexp.level > 0 ? getsnexp(snexp.level).toString(1) : ""}}$`;
     expterm.boughtOrRefunded = (_) => {
       theory.invalidatePrimaryEquation();
     };
