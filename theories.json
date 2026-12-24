@@ -73,7 +73,7 @@
     },
     "authors": "Snaeky (SnaekySnacks#1161) - Idea\nGen (Gen#3006) - Coding\nXLII (XLII#0042) - Balancing\n\nTranslations:\nDoor - Deutsch\nMathis S. & Samthi99 - Français\nMaimai - 日本語\nzalut_sky - Русский",
     "description": "The functions between a function and its derivative have many ways of being shown, this is one of them.\nFractional integration is a way to calculate what is between a function and its integral and is a smooth transition.\nAs such, as a fractional integral approaches 1, it should become the integral.",
-    "version": "7",
+    "version": "8",
     "releaseOrder": "5"
   },
   {
