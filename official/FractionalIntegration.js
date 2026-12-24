@@ -46,7 +46,7 @@ var authors = "Snaeky (SnaekySnacks#1161) - Idea\nGen (Gen#3006) - Coding\nXLII 
 "Mathis S. & Samthi99 - Français\n" +
 "Maimai - 日本語\n" +
 "zalut_sky - Русский";
-var version = 7;
+var version = 8;
 var releaseOrder = "5";
 
 requiresGameVersion("1.4.33");
@@ -126,7 +126,7 @@ const locStrings = {
 Remove $/\\pi$ in the integral limit`,
     gxMilestoneInfo1: `Change $g(x)$ to $x-\\frac{x^3}{3!}+\\frac{x^5}{5!}$`,
     gxMilestoneInfo2: `Change $g(x)$ to $(x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\frac{x^5}{5})/\\ln(10)$`,
-    gxMilestoneInfo3: `Change $g(x)$ to $1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\frac{x^4}{4!}+\\frac{x^5}{5!}$ & $q/\\pi \\to q$`,
+    gxMilestoneInfo3: `Change $g(x)$ to $1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\frac{x^4}{4!}+\\frac{x^5}{5!}$ and $q/\\pi \\to q$`,
     lambdaMilestone1: `Improve $\\lambda$ fraction to $2/3^{i}$`,
     lambdaMilestone2: `Improve $\\lambda$ fraction to $3/4^{i}$`,
     story1Title: `An Idea`,
@@ -227,7 +227,7 @@ There is still more τ to gain! Grind on!!
 Entferne $/\\pi$ im dem Integrallimit`,
     gxMilestoneInfo1: `Verändere $g(x)$ zu $x-\\frac{x^3}{3!}+\\frac{x^5}{5!}$`,
     gxMilestoneInfo2: `Verändere $g(x)$ zu $(x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\frac{x^5}{5})/\\ln(10)$`,
-    gxMilestoneInfo3: `Verändere $g(x)$ zu $1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\frac{x^4}{4!}+\\frac{x^5}{5!}$ & $q/\\pi \\to q$`,
+    gxMilestoneInfo3: `Verändere $g(x)$ zu $1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\frac{x^4}{4!}+\\frac{x^5}{5!}$ und $q/\\pi \\to q$`,
     lambdaMilestone1: `Verbessere die $\\lambda$ fraktion zu $2/3^{i}$`,
     lambdaMilestone2: `Verbessere die $\\lambda$ fraktion zu $3/4^{i}$`,
     story1Title: `Eine Idee`,
@@ -328,7 +328,7 @@ Es gibt noch mehr τ zu gewinnen! Mach weiter!!
 retire $/\\pi$ dans la limite de l'intégrale`,
     gxMilestoneInfo1: `Change g(x) à $x-\\frac{x^3}{3!}+\\frac{x^5}{5!}$`,
     gxMilestoneInfo2: `Change g(x) à $(x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\frac{x^5}{5})/\\ln(10)$`,
-    gxMilestoneInfo3: `Change g(x) à $1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\frac{x^4}{4!}+\\frac{x^5}{5!}$ & $q/\\pi \\to q$`,
+    gxMilestoneInfo3: `Change g(x) à $1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\frac{x^4}{4!}+\\frac{x^5}{5!}$ et $q/\\pi \\to q$`,
     lambdaMilestone1: `Améliore la fraction de $\\lambda$ à $2/3^{i}$`,
     lambdaMilestone2: `Améliore la fraction de $\\lambda$ à $3/4^{i}$`,
     story1Title: `Une Idée`,
@@ -425,7 +425,7 @@ Il y a encore plus de τ à gagner ! Continuez !!
     integralMilestoneInfo: `分数積分を解放`,
     gxMilestoneDesc1: `$\\sin(x)$を3項まで近似する`,
     gxMilestoneDesc2: `$\\log_{10}(1+x)$を5項まで近似`,
-    gxMilestoneDesc3: `$e^{x}を6項まで近似し、積分範囲の上限} \\pi \\text{を\\\\削除する / } $`,
+    gxMilestoneDesc3: `$e^{x}$を6項まで近似し、積分範囲の上限 $\\pi$ を削除する`,
     gxMilestoneInfo1: `g(x)を$x-\\frac{x^3}{3!}+\\frac{x^5}{5!}$へ変更する`,
     gxMilestoneInfo2: `g(x)を$(x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\frac{x^5}{5})/\\ln(10)$へ変更する`,
     gxMilestoneInfo3: `$\\text{g(x)の} 1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\frac{x^4}{4!}+\\frac{x^5}{5!} \\text{と} q/\\pi \\to q$`,
@@ -529,7 +529,7 @@ e^x！！！
 убрать $/\\pi$ из предела интегрирования`,
     gxMilestoneInfo1: `Заменить g(x) на $x-\\frac{x^3}{3!}+\\frac{x^5}{5!}$`,
     gxMilestoneInfo2: `Заменить g(x) на $(x-\\frac{x^2}{2}+\\frac{x^3}{3}-\\frac{x^4}{4}+\\frac{x^5}{5})/\\ln(10)$`,
-    gxMilestoneInfo3: `Заменить g(x) на $1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\frac{x^4}{4!}+\\frac{x^5}{5!}$ \\и $q/\\pi \\to q$`,
+    gxMilestoneInfo3: `Заменить g(x) на $1+x+\\frac{x^2}{2!}+\\frac{x^3}{3!}+\\frac{x^4}{4!}+\\frac{x^5}{5!}$ и $q/\\pi \\to q$`,
     lambdaMilestone1: `Улучшить уравнение $\\lambda$ до $2/3^{i}$`,
     lambdaMilestone2: `Улучшить уравнение $\\lambda$ до $3/4^{i}$`,
     story1Title: `Идея`,
