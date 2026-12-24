@@ -56,7 +56,7 @@ var authors = "Python's Koala\n\nThanks to Mathis S. for developing the simulati
 "Mathis S. & Samthi99 - Français\n" +
 "Maimai - 日本語\n" +
 "zalut_sky - Русский";
-var version = 2;
+var version = 3;
 var releaseOrder = "9";
 
 const locStrings = {

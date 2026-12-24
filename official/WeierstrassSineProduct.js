@@ -73,7 +73,7 @@ var authors = "xelaroc (AlexCord#6768)\n\n" +
 "Maimai - 日本語\n" +
 "zalut_sky - Русский\n" +
 "BotAn - Українська";
-var version = 5;
+var version = 6;
 var releaseOrder = "1";
 
 requiresGameVersion("1.4.33");

@@ -212,7 +212,7 @@ var authors = "Snaeky (SnaekySnacks#1161) - Structuring\nXLII (XLII#0042) - Bala
 "Maimai - 日本語\n" +
 "zalut_sky - Русский\n" +
 "BotAn - Українська";
-var version = 6;
+var version = 7;
 var releaseOrder = "3";
 
 const locStrings = {

@@ -120,7 +120,7 @@ var authors = "ellipsis\n\n" +
 "Mathis S. & Samthi99 - Français\n" +
 "Maimai - 日本語\n" +
 "zalut_sky - Русский"; //display author in the "author" field
-var version = 9; //version id, make sure to change it on update
+var version = 10; //version id, make sure to change it on update
 var releaseOrder = "2";
 
 requiresGameVersion("1.4.33");

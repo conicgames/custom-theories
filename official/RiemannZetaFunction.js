@@ -133,7 +133,7 @@ var authors = 'prop (Minh)\n\n' +
 'BotAn & hotab - Українська\n' +
 '66.69 - Filipino\n' +
 'prop - Tiếng Việt';
-var version = 5;
+var version = 6;
 var releaseOrder = '7';
 
 let pubTime = 0;

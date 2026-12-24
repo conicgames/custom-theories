@@ -63,7 +63,7 @@ var authors = "Mathis S.\n" +
 "Mathis S. & Samthi99 - Français\n" +
 "Maimai - 日本語\n" +
 "zalut_sky - Русский";
-var version = 1;
+var version = 2;
 var releaseOrder = "8";
 
 requiresGameVersion("1.4.38");
