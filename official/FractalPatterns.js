@@ -97,7 +97,7 @@ const locStrings = {
     improveNScaling: `Improve n variable scaling`,
     snBoostDesc: `$S_n$ returns total amount of triangles`,
     snBoostInfo: `Count all triangles in the sierpinsky triangle`,
-    addSTerm: `Add the term $s$ & $\\downarrow T_n$ exponent by 2`,
+    addSTerm: `Add the term $s$ \\& $\\downarrow T_n$ exponent by 2`,
     improveRDesc: `Improve $\\dot{r}$ equation`
   },
   de: {
@@ -121,7 +121,7 @@ const locStrings = {
     improveNScaling: `Améliorer la variable n`,
     snBoostDesc: `$S_n$ renvoie le nombre total de triangles`,
     snBoostInfo: `Compter tous les triangles dans le triangle de Sierpinski`,
-    addSTerm: `Ajouter le terme $s$ & $\\downarrow$ exposant de $T_n$ par 2`,
+    addSTerm: `Ajouter le terme $s$ \\& $\\downarrow$ exposant de $T_n$ par 2`,
     improveRDesc: `Améliorer l'équation de $\\dot{r}$`
   },
   ja: {
