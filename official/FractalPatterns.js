@@ -70,7 +70,7 @@ var authors = "xlii\n\n" +
 "Maimai - 日本語\n" +
 "zalut_sky - Русский\n" +
 "hotab - Українська";
-var version = 10;
+var version = 11;
 var releaseOrder = "6";
 
 requiresGameVersion("1.4.33");
