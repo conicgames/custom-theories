@@ -58,7 +58,7 @@
     },
     "authors": "xlii\n\nTranslations:\nDoor - Deutsch\nMathis S. & Samthi99 - Français\nMaimai - 日本語\nzalut_sky - Русский\nhotab - Українська",
     "description": "A theory that takes advantage of the growth of the 3 fractal patterns:\nToothpick Sequence (Tₙ),\nUlam-Warburton cellular automaton (Uₙ),\nSierpiński triangle (Sₙ).\n\nBig thanks to Gen (gen1code) and NGZ (ngz001) for all the help and suggestions with the LaTeX.",
-    "version": "10",
+    "version": "11",
     "releaseOrder": "6"
   },
   {
